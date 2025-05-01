@@ -234,7 +234,7 @@ const CheckInOutForm = () => {
   return (
     <form
       onSubmit={handleSubmit}
-      className="flex flex-col h-full gap-4 bg-bg2 max-md:px-4 p-6 max-md:mt-6 text-base w-full"
+      className="flex flex-col h-full gap-4 bg-bg2 max-md:px-4 p-6 text-base w-full"
       id="contact"
     >
       {/* <h3 className="text-xl lg:text-[2rem]/[2.5rem] font-normal text-white">

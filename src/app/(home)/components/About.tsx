@@ -10,15 +10,31 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/Room1.jpg",
+        src: "/images/home/DeluxeRoom (7).jpeg",
         alt: "Room",
       },
       {
-        src: "/images/home/Room1.jpg",
+        src: "/images/home/DeluxeRoom (1).jpeg",
         alt: "Room",
       },
       {
-        src: "/images/home/Room1.jpg",
+        src: "/images/home/DeluxeRoom (2).jpeg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/DeluxeRoom (3).jpeg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/DeluxeRoom (4).jpeg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/DeluxeRoom (5).jpeg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/DeluxeRoom (6).jpeg",
         alt: "Room",
       },
     ],
@@ -32,7 +48,25 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/Room2.jpg",
+        src: "/images/home/BunkRoom (4).jpg",
+        alt: "Room",
+      },
+
+      {
+        src: "/images/home/BunkRoom (1).jpg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/BunkRoom (2).jpg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/BunkRoom (3).jpg",
+        alt: "Room",
+      },
+
+      {
+        src: "/images/home/BunkRoom (5).jpg",
         alt: "Room",
       },
     ],
@@ -46,7 +80,19 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/Room3.jpg",
+        src: "/images/home/FamilyRoom (1).jpg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/FamilyRoom (2).jpg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/FamilyRoom (3).jpg",
+        alt: "Room",
+      },
+      {
+        src: "/images/home/FamilyRoom (4).jpg",
         alt: "Room",
       },
     ],
@@ -73,7 +119,7 @@ const About = () => {
         </p>
       </div>
 
-      <div className="bg-ternory mt-16 p-2 rounded-lg">
+      <div className="bg-ternory mt-16 md:p-2 p-3 rounded-2xl">
         <div className="">
           <SliderSwip
             data={AboutSliderData}
@@ -83,14 +129,14 @@ const About = () => {
             classNameSwiperSlide="p-1"
             modules={[Navigation, Pagination, Autoplay]}
             speed={1000}
-            autoplay={{ delay: 5000 }}
+            autoplay={{ delay: 15000 }}
             pagination={{
               clickable: true,
               el: ".about-room-pagination",
             }}
           >
             {(item) => (
-              <div className="grid md:grid-cols-6 grid-cols-1 items-center gap-4">
+              <div className="grid lg:grid-cols-6 grid-cols-1 items-center gap-4">
                 <div className="col-span-4 relative aspect-[16/10]">
                   <SliderSwip
                     data={item.images}
@@ -108,7 +154,7 @@ const About = () => {
                           src={item.src}
                           alt={item.alt}
                           fill
-                          className="object-cover rounded-lg"
+                          className="object-cover rounded-2xl"
                         />
                       </div>
                     )}

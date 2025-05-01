@@ -45,7 +45,7 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
   }, [openModal]);
   return (
     <div>
-      <div className="grid lg:grid-cols-6 grid-cols-1 gap-4 md:gap-6">
+      <div className="grid lg:grid-cols-6 items-center grid-cols-1 gap-4 md:gap-6">
         <div
           className={`w-full md:col-span-4 col-span-2 room-button  ${
             index && index % 2 === 0 ? "md:order-1" : "md:order-2"
@@ -71,7 +71,7 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
                   src={card?.src}
                   alt={card?.alt}
                   fill
-                  className="object-cover"
+                  className="object-cover rounded-2xl"
                 />
               </div>
             )}
@@ -106,13 +106,13 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
               {button.href ? (
                 <Link
                   href={button?.href}
-                  className="font-bold text-secondary underline text-sm capitalize "
+                  className="font-bold text-secondary underline capitalize hover:text-primary duration-300"
                 >
                   {button.label}
                 </Link>
               ) : (
                 <button
-                  className="text-secondary font-black underline text-sm capitalize cursor-pointer"
+                  className="text-secondary font-black underline text-lg capitalize cursor-pointer hover:text-primary duration-300"
                   onClick={() => setOpenModal(true)}
                 >
                   {button.label}

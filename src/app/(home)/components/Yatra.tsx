@@ -83,7 +83,7 @@ const ExploreGlampData = [
 const Yatra = () => {
   return (
     <div className="bg-bg">
-      <div className="space-y-10">
+      <div className="md:space-y-20 space-y-14">
         {ExploreGlampData?.map((data, index: number) => (
           <TwoColSection2 {...data} index={index} key={index} />
         ))}

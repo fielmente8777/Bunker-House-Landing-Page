@@ -20,7 +20,7 @@ const Banner: React.FC<BannerProps> = ({ logo, image }) => {
       <div className="relative">
         {logo && logo.src && (
           <div className="absolute top-0 left-0 w-full z-50 md:mt-4 mt-2">
-            <div className="relative lg:w-36 md:w-24 sm:w-20 w-14 aspect-[4/4] mx-auto">
+            <div className="relative lg:w-36 md:w-24 sm:w-20 w-13 aspect-[4/4] mx-auto">
               <Image
                 src={logo.src}
                 alt={logo.alt}
@@ -31,7 +31,7 @@ const Banner: React.FC<BannerProps> = ({ logo, image }) => {
           </div>
         )}
 
-        <div className="relative w-full md:aspect-[16/8] aspect-[16/11]">
+        <div className="relative w-full md:aspect-[16/8] aspect-[16/9.5]">
           <Image
             src={image.src}
             alt={image.alt}

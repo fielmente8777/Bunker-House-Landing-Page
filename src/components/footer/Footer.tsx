@@ -13,14 +13,14 @@ const Footer = () => {
           </div>
 
           <div className="flex flex-col items-center gap-4 text-sm mt-4">
-            <Link
-              href={"#"}
+            <p
+              // href={"#"}
               // target="_blank"
-              className="text-center hover:text-primary max-w-[400px] px-2"
+              className="text-center max-w-[400px] px-2"
             >
               The Bunker House, Photibasa, Ukhimath, Road, Chopta, Uttarakhand
               246469
-            </Link>
+            </p>
 
             <Link
               href={"mailto:harjihospitalities@gmail.com"}

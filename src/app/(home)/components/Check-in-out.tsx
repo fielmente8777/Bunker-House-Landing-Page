@@ -271,7 +271,7 @@ const CheckInOut = () => {
         <Link
           href="https://live.ipms247.com/booking/book-rooms-thebunkerhousecafeandstay"
           target="_blank"
-          className="text-center bg-secondary w-full h-full flex items-center justify-center rounded-r-xl text-white hover:bg-secondary duration-300 transition-all ease-in-out font-semibold barlow uppercase text-xs cursor-pointer"
+          className="text-center bg-secondary  w-full h-full flex items-center justify-center rounded-r-xl text-white hover:bg-secondary duration-300 transition-all ease-in-out font-semibold barlow uppercase text-xs cursor-pointer"
         >
           {isSubmitting ? (
             <span className="border-t-2 border-primary w-6 h-6 rounded-full animate-spin" />
