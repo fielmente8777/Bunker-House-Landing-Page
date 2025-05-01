@@ -1,26 +1,69 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer utilities {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --color-primary: #88c9b1;
+    --color-secondary: #37a08c;
+    --color-ternory: #2e282a;
+    --color-bg: #f4fffb;
+    --color-b2: #2E282A;
+    --color-ligth: #777777;
+    --color-dark-light-text: #a3a3a3;
+    --color-text: #363636;
+    --color-stroke-light: #37a08c;
   }
+
+  @theme {
+    --color-primary: #88c9b1;
+    --color-secondary: #37a08c;
+    --color-ternory: #2e282a;
+    --color-bg: #e4fff5;
+    --color-bg2: #2E282A;
+    --color-ligth: #777777;
+    --color-dark-light-text: #a3a3a3;
+    --color-text: #363636;
+    --color-stroke-light: #37a08c;
+  }
+
+  body {
+    background: var(--color-bg);
+  }
+
+  .container {
+    @apply max-w-7xl  mx-auto md:px-6 px-4;
+  }
+} 
+ 
+/* hide the default arrow icons  */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  margin: 0;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* About rooms slider pagination button custom design  */
+.about-room-pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: #88c9b1;
+}
+
+.about-room-pagination .swiper-pagination-bullet-active {
+  width: 32px;
+  height: 8px;
+  background-color: #88c9b1;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.about-room-navigation .swiper-button-next, .about-room-navigation .swiper-button-prev{
+  color: #363636; /* Default icon color */
+  border-radius: 50%; /* Make the buttons circular */
+  
+  &::after {
+    font-weight: 900;
+    font-size: 1.4rem;
+  }
 }
