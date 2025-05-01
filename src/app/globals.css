@@ -48,6 +48,7 @@ input[type="number"]::-webkit-outer-spin-button {
   width: 8px;
   height: 8px;
   background-color: #88c9b1;
+  opacity: 1;
 }
 
 .about-room-pagination .swiper-pagination-bullet-active {
