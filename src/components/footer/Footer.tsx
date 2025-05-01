@@ -43,7 +43,7 @@ const Footer = () => {
         <div className="bg-primary py-4 mt-10 w-full rounded-b-lg">
           <div className="flex md:flex-row flex-col justify-center gap-2 text-text text-sm ">
             <div className="flex md:flex-row flex-col justify-center gap-2">
-              <p className="text-center">© North Wind</p>
+              <p className="text-center">© Bunker House</p>
               <p className="text-center">• All rights reserved</p>
             </div>
 
