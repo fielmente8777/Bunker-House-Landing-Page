@@ -2,9 +2,7 @@
 import Image from "next/image";
 import { Autoplay, Navigation } from "swiper/modules";
 import SliderSwip from "./SliderSwip";
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import CheckInOutForm from "@/app/(home)/components/Check-in-out-Form";
 
 export interface TwoColSectionProps {
   title: string;
@@ -32,9 +30,8 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
   benifts,
   images,
   index,
-  button,
 }) => {
-  const [openModal, setOpenModal] = useState(false);
+  const [openModal,] = useState(false);
 
   useEffect(() => {
     if (openModal) {
@@ -57,8 +54,8 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
             modules={[Autoplay, Navigation]}
             navigation={true}
             classNameSwiper={`w-full ${index && index % 2 !== 0
-                ? "border-shadow-right"
-                : "border-shadow-left"
+              ? "border-shadow-right"
+              : "border-shadow-left"
               }`}
           >
             {(card) => (
