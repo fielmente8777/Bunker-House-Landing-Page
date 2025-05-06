@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Footer from "@/components/footer/Footer";
 import { montserrat } from "@/fonts";
 import "./globals.css";
+import Whatsapp from "@/components/ContactButton/WhatsApp";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -19,6 +20,7 @@ export default function RootLayout({
       <body className={`${montserrat.className} antialiased`}>
         {children}
         <Footer />
+        <Whatsapp whatsAppNumber="9045951195" />
       </body>
     </html>
   );

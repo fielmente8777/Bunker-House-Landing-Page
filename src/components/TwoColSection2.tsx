@@ -47,9 +47,8 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
     <div>
       <div className="grid lg:grid-cols-6 items-center grid-cols-1 gap-4 md:gap-6">
         <div
-          className={`w-full md:col-span-4 col-span-2 room-button  ${
-            index && index % 2 === 0 ? "md:order-1" : "md:order-2"
-          }`}
+          className={`w-full md:col-span-4 col-span-2 room-button  ${index && index % 2 === 0 ? "md:order-1" : "md:order-2"
+            }`}
         >
           <SliderSwip
             data={images}
@@ -57,11 +56,10 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
             spaceBetween={22}
             modules={[Autoplay, Navigation]}
             navigation={true}
-            classNameSwiper={`w-full ${
-              index && index % 2 !== 0
+            classNameSwiper={`w-full ${index && index % 2 !== 0
                 ? "border-shadow-right"
                 : "border-shadow-left"
-            }`}
+              }`}
           >
             {(card) => (
               <div
@@ -79,9 +77,8 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
         </div>
 
         <div
-          className={`flex flex-col gap-4 col-span-2 ${
-            index !== undefined && index % 2 === 0 ? "md:order-2" : "md:order-1"
-          }`}
+          className={`flex flex-col gap-4 col-span-2 ${index !== undefined && index % 2 === 0 ? "md:order-2" : "md:order-1"
+            }`}
         >
           <h1 className="text-secondary font-semibold text-sm">{title}</h1>
 
@@ -101,7 +98,7 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
             </ul>
           )}
 
-          {button && (
+          {/* {button && (
             <div>
               {button.href ? (
                 <Link
@@ -119,9 +116,9 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
                 </button>
               )}
             </div>
-          )}
+          )} */}
 
-          {openModal && (
+          {/* {openModal && (
             <div className="fixed inset-0 bg-bg2/30 z-50 flex justify-center items-center">
               <div className="relative">
                 <CheckInOutForm />
@@ -134,7 +131,7 @@ const TwoColSection2: React.FC<TwoColSectionProps> = ({
                 </div>
               </div>
             </div>
-          )}
+          )} */}
         </div>
       </div>
     </div>
