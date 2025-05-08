@@ -1,17 +1,17 @@
 "use client";
 import { countries } from "@/data/countryCode";
-import { getDateInputLimits } from "@/utils/getDateInputLimits";
+// import { getDateInputLimits } from "@/utils/getDateInputLimits";
 import axios from "axios";
 import React, { ChangeEvent, useRef, useState } from "react";
 
 const CheckInOutForm = () => {
   const formRef = useRef<HTMLFormElement | null>(null);
-  const checkInRef = useRef<HTMLInputElement | null>(null);
-  const checkInOutRef = useRef<HTMLInputElement | null>(null);
+  // const checkInRef = useRef<HTMLInputElement | null>(null);
+  // const checkInOutRef = useRef<HTMLInputElement | null>(null);
   const [countryCode, setCountryCode] = useState("+91"); // Default country code
-  const { min } = getDateInputLimits({
-    showPast: false,
-  });
+  // const { min } = getDateInputLimits({
+  //   showPast: false,
+  // });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
@@ -234,7 +234,7 @@ const CheckInOutForm = () => {
           )}
         </div>
 
-        <div className="border-ligth  border relative flex flex-col items-center">
+        {/* <div className="border-ligth  border relative flex flex-col items-center">
           <input
             type="date"
             placeholder="Check in"
@@ -259,7 +259,7 @@ const CheckInOutForm = () => {
           )}
         </div>
 
-        <div className="border-ligth  border flex flex-col border items-center relative">
+        <div className="border-ligth  border flex flex-col items-center relative">
           <input
             type="date"
             name="checkOut"
@@ -281,7 +281,7 @@ const CheckInOutForm = () => {
           {error.checkOut && (
             <span className="text-red-500 text-xs">{error.checkOut}</span>
           )}
-        </div>
+        </div> */}
 
         <div className="border-ligth  border h-full flex flex-col items-center">
           <textarea

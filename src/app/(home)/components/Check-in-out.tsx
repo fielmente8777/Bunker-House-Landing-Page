@@ -1,18 +1,18 @@
 "use client";
 import { countries } from "@/data/countryCode";
-import { getDateInputLimits } from "@/utils/getDateInputLimits";
+// import { getDateInputLimits } from "@/utils/getDateInputLimits";
 import axios from "axios";
 import Link from "next/link";
 import { ChangeEvent, useRef, useState } from "react";
 
 const CheckInOut = () => {
   const formRef = useRef<HTMLFormElement | null>(null);
-  const checkInRef = useRef<HTMLInputElement | null>(null);
-  const checkInOutRef = useRef<HTMLInputElement | null>(null);
+  // const checkInRef = useRef<HTMLInputElement | null>(null);
+  // const checkInOutRef = useRef<HTMLInputElement | null>(null);
   const [countryCode, setCountryCode] = useState("+91"); // Default country code
-  const { min } = getDateInputLimits({
-    showPast: false,
-  });
+  // const { min } = getDateInputLimits({
+  //   showPast: false,
+  // });
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
@@ -160,7 +160,7 @@ const CheckInOut = () => {
       className={`rounded-xl grid grid-cols-12 bg-ternory text-white divide-x divide-form-light shadow-xl`}
       ref={formRef}
     >
-      <div className="col-span-2 h-full flex flex-col items-center">
+      <div className="col-span-3 h-full flex flex-col items-center">
         <input
           type="text"
           name="fullName"
@@ -173,7 +173,7 @@ const CheckInOut = () => {
         )}
       </div>
 
-      <div className="col-span-2 w-full flex flex-col items-center ">
+      <div className="col-span-3 w-full flex flex-col items-center ">
         <div className="flex items-center py-6 ps-1">
           <div>
             <select
@@ -209,7 +209,7 @@ const CheckInOut = () => {
         )}
       </div>
 
-      <div className="col-span-2 h-full flex flex-col items-center">
+      <div className="col-span-3 h-full flex flex-col items-center">
         <input
           type="text"
           name="EmailId"
@@ -221,7 +221,7 @@ const CheckInOut = () => {
           <span className="text-red-500 text-xs">{error.EmailId}</span>
         )}
       </div>
-
+{/* 
       <div className="col-span-2 relative flex flex-col items-center">
         <input
           type="date"
@@ -243,9 +243,9 @@ const CheckInOut = () => {
         {error.checkIn && (
           <span className="text-red-500 text-xs">{error.checkIn}</span>
         )}
-      </div>
+      </div> */}
 
-      <div className="flex flex-col col-span-2 items-center relative">
+      {/* <div className="flex flex-col col-span-2 items-center relative">
         <input
           type="date"
           name="checkOut"
@@ -265,9 +265,9 @@ const CheckInOut = () => {
         {error.checkOut && (
           <span className="text-red-500 text-xs">{error.checkOut}</span>
         )}
-      </div>
+      </div> */}
 
-      <div className="h-full col-span-2 flex  items-center">
+      <div className="h-full col-span-3 flex  items-center">
         <Link
           href="https://live.ipms247.com/booking/book-rooms-thebunkerhousecafeandstay"
           target="_blank"
