@@ -240,7 +240,7 @@ const CheckInOutForm = () => {
             placeholder="Check in"
             name="checkIn"
             min={min}
-            ref={checkInRef}
+            // ref={checkInRef}
             onChange={handleInputChange}
             // className={`outline-none border-none w-full px-2 bg-transparent pointer-events-auto text-xs barlow opacity-0`}
             // className="outline-none border-none w-full placeholder:text-[#4C4C4C] pointer-events-auto text-ligth py-4 px-2 h-full bg-transparent barlow opacity-0"
