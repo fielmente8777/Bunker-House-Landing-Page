@@ -286,7 +286,8 @@ const CheckInOutForm = () => {
         <div className="border-ligth  border h-full flex flex-col items-center">
           <textarea
             name="message"
-            placeholder="Enquiry now to get additional discounts!*"
+            placeholder="How can i help you?"
+            required
             value={formData.message}
             rows={3}
             onChange={(e) => setFormData((prev) => ({ ...prev, message: e.target.value }))}
