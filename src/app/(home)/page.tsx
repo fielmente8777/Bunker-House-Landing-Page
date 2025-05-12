@@ -1,9 +1,8 @@
 import Link from "next/link";
+import { FaRegCalendarAlt, FaWhatsapp } from "react-icons/fa";
 import About from "./components/About";
 import Banner from "./components/Banner";
-import CheckInOutComp from "./components/CheckInOutComp";
 import Yatra from "./components/Yatra";
-import { FaRegCalendarAlt, FaWhatsapp } from "react-icons/fa";
 
 const message = encodeURIComponent(
   "Hello, I would like to inquire about room availability and rates.\n Check in- \n Check out-"
@@ -38,7 +37,7 @@ const HomePage = () => {
             <Link
               href="https://live.ipms247.com/booking/book-rooms-thebunkerhousecafeandstay"
               target="_blank"
-              className="bg-secondary text-white rounded-full px-6 py-3 flex items-center gap-2"
+              className="bg-secondary text-white rounded-full px-6 py-3 flex items-center gap-2 hover:bg-ternory duration-300"
             >
               <FaRegCalendarAlt /> Book Now
             </Link>
@@ -70,9 +69,9 @@ const HomePage = () => {
       </div>
 
       {/* Check in out  */}
-      <div className="max-w-[1100px] md:px-4 px-0 mx-auto md:py-10 py-0">
+      {/* <div className="max-w-[1100px] md:px-4 px-0 mx-auto md:py-10 py-0">
         <CheckInOutComp />.
-      </div>
+      </div> */}
     </div>
   );
 };
