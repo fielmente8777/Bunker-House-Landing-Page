@@ -25,7 +25,11 @@ const Banner: React.FC<BannerProps> = ({ logo, image }) => {
                 src={logo.src}
                 alt={logo.alt}
                 className="object-cover"
+                loading="eager"
                 fill
+                priority={true}
+                quality={100}
+                sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 25vw"
               />
             </div>
           </div>
