@@ -10,31 +10,31 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/DeluxeRoom (7).jpeg",
+        src: "/images/home/DeluxeRoom (7).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (1).jpeg",
+        src: "/images/home/DeluxeRoom (1).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (2).jpeg",
+        src: "/images/home/DeluxeRoom (2).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (3).jpeg",
+        src: "/images/home/DeluxeRoom (3).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (4).jpeg",
+        src: "/images/home/DeluxeRoom (4).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (5).jpeg",
+        src: "/images/home/DeluxeRoom (5).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/DeluxeRoom (6).jpeg",
+        src: "/images/home/DeluxeRoom (6).webp",
         alt: "Room",
       },
     ],
@@ -48,25 +48,25 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/BunkRoom (4).jpg",
+        src: "/images/home/BunkRoom (4).webp",
         alt: "Room",
       },
 
       {
-        src: "/images/home/BunkRoom (1).jpg",
+        src: "/images/home/BunkRoom (1).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/BunkRoom (2).jpg",
+        src: "/images/home/BunkRoom (2).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/BunkRoom (3).jpg",
+        src: "/images/home/BunkRoom (3).webp",
         alt: "Room",
       },
 
       {
-        src: "/images/home/BunkRoom (5).jpg",
+        src: "/images/home/BunkRoom (5).webp",
         alt: "Room",
       },
     ],
@@ -80,19 +80,19 @@ const AboutSliderData = [
   {
     images: [
       {
-        src: "/images/home/FamilyRoom (1).jpg",
+        src: "/images/home/FamilyRoom (1).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/FamilyRoom (2).jpg",
+        src: "/images/home/FamilyRoom (2).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/FamilyRoom (3).jpg",
+        src: "/images/home/FamilyRoom (3).webp",
         alt: "Room",
       },
       {
-        src: "/images/home/FamilyRoom (4).jpg",
+        src: "/images/home/FamilyRoom (4).webp",
         alt: "Room",
       },
     ],

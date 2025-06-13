@@ -16,7 +16,7 @@ const ExploreGlampData = [
     },
     images: [
       {
-        src: "/images/home/Chardham1.png",
+        src: "/images/home/Chardham1.webp",
         alt: "Northwind-image",
       },
     ],
@@ -30,7 +30,7 @@ const ExploreGlampData = [
     },
     images: [
       {
-        src: "/images/home/Chardham2.png",
+        src: "/images/home/Chardham2.webp",
         alt: "Northwind-image",
       },
     ],
@@ -49,7 +49,7 @@ const ExploreGlampData = [
     },
     images: [
       {
-        src: "/images/home/Chardham3.png",
+        src: "/images/home/Chardham3.webp",
         alt: "Northwind-image",
       },
     ],
@@ -68,7 +68,7 @@ const ExploreGlampData = [
     },
     images: [
       {
-        src: "/images/home/Chardham4.png",
+        src: "/images/home/Chardham4.webp",
         alt: "Northwind-image",
       },
     ],

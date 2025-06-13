@@ -16,7 +16,7 @@ const BannerData = {
     alt: "logo",
   },
   image: {
-    src: "/images/home/HomeBanner.jpg",
+    src: "/images/home/HomeBanner.webp",
     alt: "Home Banner",
   },
 };
