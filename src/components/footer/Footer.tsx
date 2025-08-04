@@ -1,9 +1,13 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const Logo = "/logo 1.png";
 
 const Footer = () => {
+  const pathName = usePathname();
+  if(pathName === "/thank-you/") return null;
   return (
     <footer className="md:py-10 py-2 px-6 container">
       <div className="text-white bg-secondary rounded-lg !px-0">
