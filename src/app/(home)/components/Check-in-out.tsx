@@ -112,13 +112,13 @@ const CheckInOut = () => {
 
     try {
       const { data } = await axios.post(
-        "https://nexon.eazotel.com/eazotel/addcontacts",
+        "https://gn.eazotel.com/api/v1/public/leads",
         {
-          Domain: "sumittest", // Replace with your actual domain value
+          domain: "sumittest", // Replace with your actual domain value
           email: formData?.EmailId,
-          Name: formData?.fullName,
-          Contact: formData?.PhoneNumber, // Combine country code and phone number
-          Description: `Check-in ${formData?.checkIn}, Check-out: ${formData?.checkOut},`,
+          name: formData?.fullName,
+          phone: formData?.PhoneNumber, // Combine country code and phone number
+          message: `Check-in ${formData?.checkIn}, Check-out: ${formData?.checkOut},`,
         },
         {
           headers: {
@@ -126,7 +126,7 @@ const CheckInOut = () => {
           },
         }
       );
-      if (data.Status) {
+      if (data.success) {
         setFormData({
           checkIn: "",
           checkOut: "",
